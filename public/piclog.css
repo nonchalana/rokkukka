@@ -83,8 +83,8 @@ ul{
   bottom: -10px;
   left: 5px;
   font-size: 30px;
-  color: white;
-  text-shadow: 3px 3px 0 #ede7dc, -3px -3px 0 #ede7dc, 3px -3px 0 #ede7dc, -3px 3px 0 #ede7dc;
+  color: #ede7dc;
+  text-shadow: 3px 3px 0 white, -3px -3px 0 white, 3px -3px 0 white, -3px 3px 0 white;
   filter: drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
 }
 
