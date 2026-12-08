@@ -7,9 +7,8 @@ html {
 }
 
 body {
-  background-size: cover;
   color: #763231;
-  background: url("rooty.jpg");
+  background: url("rooty.jpg") cover;
   font-family: windows;
   background-repeat: no-repeat;
 }
