@@ -7,7 +7,7 @@ html {
 }
 
 body {
-  color: #ede7dc;
+  color: white;
   background: url("rooty.jpg");
   background-size: cover;
   background-position: center;
@@ -107,19 +107,19 @@ ul{
 
 b {
   font-size: 12px;
-  color: #ede7dc;
+  color: white;
   text-decoration: underline;
 }
 
 p {
   font-size: 10px;
-  color: ##ede7dc;
+  color: white;
 }
 
 a {
   font-weight: bold;
   font-size: 10px;
-  color: #ede7dc;
+  color: white;
   font-family: windows;
 }
 
@@ -131,7 +131,7 @@ a:hover {
 h1 {
   font-family: spirit;
   font-size: 20px;
-  color: ##ede7dc;
+  color: #ede7dc;
   text-shadow: 3px 3px 0 white, -3px -3px 0 white, 3px -3px 0 white, -3px 3px 0 white;
   filter: drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
 }
@@ -156,7 +156,7 @@ h3 {
 }
 
 .text01 {
-  color: #ede7dc;
+  color: white;
   font-size: 12px;
   border: solid 7px;
   border-image: url("biscuitborder.png") 7 fill round;
@@ -218,7 +218,7 @@ h3 {
 
 .text01::-webkit-scrollbar-thumb {
   width: 3px;
-  background: #ede7dc;
+  background: white;
   height: 3px;
 }
 
