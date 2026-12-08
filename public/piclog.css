@@ -10,6 +10,7 @@ body {
   color: #763231;
   background: url("rooty.jpg");
   font-family: windows;
+  background-repeat: no-repeat;
 }
 
 body::-webkit-scrollbar {
