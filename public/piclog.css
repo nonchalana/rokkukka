@@ -205,7 +205,7 @@ h3 {
 }
 
 .mid {
-  background: rgba(254, 251, 253, .25);
+  background: rgba(254, 251, 253, .75);
   height: 100%;
   width: 650px;
   grid-row-start: 2;
