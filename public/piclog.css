@@ -177,8 +177,7 @@ h3 {
 
 .c1 {
   font-size: 12px;
-  border: solid 7px;
-  border-image: url("biscuitborder.png") 7 fill round;
+  border: solid 1px;
   width: 810px;
   height: 522.5px;
   padding: 5.5px;
