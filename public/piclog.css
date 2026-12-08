@@ -1,1 +1,278 @@
+html {
+  cursor: url(bflutter.png), auto;
+}
 
+::selection {
+  background: #f2b2cf;
+}
+
+body {
+  color: #763231;
+  background: url("pinkietile.jpg");
+  font-family: windows;
+}
+
+body::-webkit-scrollbar {
+  height: 3px;
+  width: 3px;
+}
+
+body::-webkit-scrollbar-thumb {
+  width: 3px;
+  background: #824140;
+  height: 3px;
+}
+
+body::-webkit-scrollbar-corner {
+  height: 3px;
+}
+@font-face{
+  font-family: windows;
+  src: url("W95FA.otf");
+}
+
+@font-face {
+  font-family: PlanetMegapolis;
+  src: url(PLANM___.TTF);
+}
+
+@font-face {
+    font-family: spirit;
+    src: url(Spirit.ttf);
+}
+
+.piclog
+    width:100%;
+    max-width:150px;
+}
+
+.paw{
+	width: 10px;
+	height: 10px;
+	padding-right: 3px;
+}
+
+ul{
+	list-style-type: none
+}
+
+.list{
+	display: inline-block;
+	text-align: left;
+}
+
+.wrap{
+	background: url("cupkaek.gif");
+	width: 100%;
+    height: 100%;
+	border: solid 1px;
+	border-radius: 10px 10px 0px 0px;
+    border-color: #763231;
+	position: relative;
+	display: block;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	bottom: -3px;
+	unicode-bidi: isolate;
+}
+
+.wrap h1{
+  position: absolute; 
+  bottom: -10px;
+  left: 5px;
+  font-size: 30px;
+  color: #824140;
+  text-shadow: 3px 3px 0 white, -3px -3px 0 white, 3px -3px 0 white, -3px 3px 0 white;
+  filter: drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
+}
+
+.lace{
+  position: absolute;
+  top: -10px;
+  left: -.8px;
+  background: url("pinklacediv.png");
+  width: 100%;
+  height: 36px;
+  background-repeat: repeat-x;
+  border: solid 1px;
+  border-bottom: none;
+  border-color: #763231;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.lacemid{
+  position: absolute;
+  top: -10px;
+  left: -.8px;
+  background: url("pinklacediv.png");
+  width: 100%;
+  height: 36px;
+  background-repeat: repeat-x;
+  filter: brightness(110%) drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
+}
+
+b {
+  font-size: 12px;
+  color: #763231;
+  text-decoration: underline;
+}
+
+p {
+  font-size: 10px;
+  color: #763231;
+}
+
+a {
+  font-weight: bold;
+  font-size: 10px;
+  color: #824140;
+  font-family: windows;
+}
+
+a:hover {
+  cursor: url(bflutter.png), auto;
+  color: #f2d3de;
+}
+
+h1 {
+  font-family: spirit;
+  font-size: 20px;
+  color: #824140;
+  text-shadow: 3px 3px 0 white, -3px -3px 0 white, 3px -3px 0 white, -3px 3px 0 white;
+  filter: drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
+}
+
+h3 {
+  font-family: spirit;
+  font-size: 16px;
+  color: #824140;
+  text-shadow: 3px 3px 0 white, -3px -3px 0 white, 3px -3px 0 white, -3px 3px 0 white;
+  filter: drop-shadow(1px 1px 0px rgba(128, 128, 128, 0.322));
+}
+
+.headbanner {
+  float: left;
+  width: 5%;
+}
+
+.div {
+  margin-top: 25px;
+  width: 200px;
+  height: 31px;
+}
+
+.text01 {
+  color: #763231;
+  font-size: 12px;
+  border: solid 7px;
+  border-image: url("biscuitborder.png") 7 fill round;
+  height: 100px;
+  width: 100px;
+  padding: 8px;
+  overflow: scroll;
+}
+
+.c1 {
+  font-size: 12px;
+  border: solid 7px;
+  border-image: url("biscuitborder.png") 7 fill round;
+  width: 810px;
+  height: 522.5px;
+  padding: 5.5px;
+  padding-top: 2px;
+  padding-bottom: 8px;
+  display: grid;
+  grid-gap: 3px;
+  grid-template-columns: repeat(4, 1fr)
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas:
+	"top, top, top, top"
+    "nav, mid, mid, mid";
+  justify-content: center;
+}
+
+.top{
+  border-radius: 10px 10px 0px 0px;
+  padding-top: 11px;
+  grid-row-start: 1;
+  grid-area: 1 / 1 / 2 / 5;
+  font-family: spirit;
+  height: 123px;
+  width: 100%;
+}
+
+.mid {
+  background: rgba(254, 251, 253, .25);
+  height: 100%;
+  width: 650px;
+  grid-row-start: 2;
+  grid-column-start: 2;
+  grid-area: 2 / 2 / 3 / 5;
+  overflow: auto;
+  border: solid 1px;
+  border-top: none;
+  border-color: #763231;
+  -moz-border-radius: 0px;
+  -webkit-border-radius: 0px 0px 10px 10px;
+  border-radius: 0px 0px 10px 0px;
+}
+
+.nav {
+  background: rgba(254, 251, 253, .25);
+  height: 100%;
+  width: 150px;
+  grid-row-start: 2;
+  grid-column-start: 1;
+  grid-area: 2 / 1 / 3 / 2;
+  border: solid 1px;
+  border-top: none;
+  border-color: #763231;
+  -moz-border-radius: 0px;
+  -webkit-border-radius: 10px 10px 0px 0px;
+  border-radius: 0px 0px 0px 10px;
+  float: left;
+}
+
+.text01::-webkit-scrollbar {
+  height: 3px;
+  width: 3px;
+}
+
+.text01::-webkit-scrollbar-thumb {
+  width: 3px;
+  background: #763231;
+  height: 3px;
+}
+
+.text01::-webkit-scrollbar-corner {
+  height: 3px;
+}
+
+.buttonz{
+width: 606px;
+}
+
+.buttonz:img{
+	width: 99px;
+	height: 56px;
+}
+
+#statuscafe {
+    color: #763231;
+    font-size: 10px;
+    padding: .5em;
+    background: linear-gradient(#f2b2cf, white, #f2b2cf);
+    border: 1px solid #763231;
+    border-radius: 10px;
+    position: fixed;
+    bottom: 2px;
+    left: 2px;
+}
+#statuscafe-username {
+    margin-bottom: .5em;
+}
+
+#statuscafe-content {
+    margin: 0 1em 0.5em 1em;
+}
